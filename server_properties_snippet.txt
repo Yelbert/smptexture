@@ -1,0 +1,6 @@
+# Naamloos SMP animated chat 26.4.2, 2.5x animation speed
+require-resource-pack=false
+resource-pack=https://raw.githubusercontent.com/Yelbert/smptexture/main/NaamloosSMP-AnimatedChat-26.4.2.zip
+resource-pack-sha1=1575391865141608de7d98bde3975c6f5e8c3c0a
+resource-pack-id=49159286-0399-4382-be05-515a10944643
+resource-pack-prompt={"text":"Download the optional Naamloos SMP animated chat pack!","color":"light_purple"}
