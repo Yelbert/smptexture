@@ -1,6 +1,6 @@
-# Naamloos SMP animated chat 26.4.2, 2.5x animation speed
+# Naamloos SMP animated chat 26.4.3, custom RGB565 GPU shimmer
 require-resource-pack=false
-resource-pack=https://raw.githubusercontent.com/Yelbert/smptexture/main/NaamloosSMP-AnimatedChat-26.4.2.zip
-resource-pack-sha1=1575391865141608de7d98bde3975c6f5e8c3c0a
-resource-pack-id=49159286-0399-4382-be05-515a10944643
+resource-pack=https://raw.githubusercontent.com/Yelbert/smptexture/main/NaamloosSMP-AnimatedChat-26.4.3.zip
+resource-pack-sha1=3b1be24e7617230396f98987e933ad98a0fc95de
+resource-pack-id=84dceb46-8b5a-4f91-a858-1a3de6e742de
 resource-pack-prompt={"text":"Download the optional Naamloos SMP animated chat pack!","color":"light_purple"}
