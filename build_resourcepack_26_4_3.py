@@ -151,9 +151,11 @@ void main() {
 
     vec3 vc = vertexColor.rgb;
     if (isCustomMarker(rc)) {
-        // A traveling luminance wave preserves the chosen hue and saturation.
-        float shimmer = 0.78 + 0.22 * (0.5 + 0.5 * sin(screenPos.x * 28.0 - time * 0.5));
-        vc = decodeCustom(rc) * shimmer * mult;
+        // Strong traveling wave + bright liquid-light sheen crest across custom gradients
+        float w = 0.5 + 0.5 * sin(screenPos.x * 16.0 - time * 1.15);
+        float sheen = pow(w, 3.0) * 0.42;
+        vec3 base = decodeCustom(rc);
+        vc = clamp(mix(base * 0.52, base * 1.15, w) + vec3(sheen), 0.0, 1.0) * mult;
     } else if (isMarker(rc, vec3(254.0/255.0, 254.0/255.0, 1.0/255.0))) {
         vc = grad3(wave * 0.45, vec3(0.0, 0.94, 1.0), vec3(0.06, 0.80, 0.56), vec3(0.66, 0.34, 0.98)) * mult;
     } else if (isMarker(rc, vec3(254.0/255.0, 254.0/255.0, 2.0/255.0))) {
